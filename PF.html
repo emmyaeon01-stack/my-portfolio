@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajewole Emmanuel | Frontend Developer</title>
+  <link rel="stylesheet" href="PF.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>Emmy<span>Aeon</span></h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button id="darkBtn">🌙</button>
+  </nav>
+
+  <section id="home" class="hero">
+    <img src="profile.jpg" alt="Ajewole Emmanuel" class="profile-pic">
+    <h1>Hi, I'm <span>Ajewole Emmanuel Oluwadunsin</span> 👋</h1>
+    <p>I am a <b id="typing"></b></p>
+    <p>📍 Akure, Ondo State, Nigeria</p>
+    <p>I build simple and beautiful websites with HTML, CSS, JavaScript and React.</p>
+    <a href="#projects" class="btn">See My Work</a>
+    <a href="https://wa.me/2347077144948" target="_blank" class="btn outline">Chat on WhatsApp</a>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      My name is Ajewole Emmanuel Oluwadunsin, also known as Emmy Aeon.
+      I am a Frontend Developer from Akure, Ondo State.
+      I love building online stores and websites like Jumia, Temu and Alibaba.
+      Right now I am building <b>Aeons Mart</b>, my own e-commerce website.
+    </p>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div>HTML</div>
+      <div>CSS</div>
+      <div>JavaScript</div>
+      <div>React</div>
+      <div>Responsive Design</div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=600&q=80">
+        <h3>Aeons Mart</h3>
+        <p>An e-commerce website like Jumia. Blue theme, search, categories, flash sale, cart and wishlist. Built with HTML, CSS, JavaScript and React.</p>
+        <button onclick="alert('Aeons Mart coming soon!')">View Project</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&q=80">
+        <h3>Portfolio Website</h3>
+        <p>This portfolio you are seeing now. Built with HTML, CSS and JavaScript. Has dark mode and typing effect.</p>
+        <button onclick="alert('You are already here!')">View Project</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=80">
+        <h3>Coming Soon</h3>
+        <p>My next project will be here. I am learning every day.</p>
+        <button>Coming Soon</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>Want a website for your business? Let's talk.</p>
+    <p>📞 <a href="tel:07077144938">07077144938</a></p>
+    <p>📧 <a href="mailto:emmyaeon01@gmail.com">emmyaeon01@gmail.com</a></p>
+    <p>📸 Instagram: <a href="https://instagram.com/emmy_aeon" target="_blank">@emmy_aeon</a></p>
+    <p>💬 WhatsApp: <a href="https://wa.me/2347077144948" target="_blank">Chat with me</a></p>
+
+    <form id="contactForm">
+      <input type="text" id="nameInput" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="msg"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Ajewole Emmanuel Oluwadunsin. Built with 💙 in Akure.</p>
+  </footer>
+
+  <script src="pf.js"></script>
+</body>
+</html>
